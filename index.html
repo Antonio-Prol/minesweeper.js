@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscaminas</title>
+  <style>
+    #board {
+      display: grid;
+      grid-template-columns: repeat(8, 40px);
+      gap: 4px;
+      margin-top: 20px;
+    }
+
+    .cell {
+      width: 40px;
+      height: 40px;
+      background: #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .open {
+      background: #eee;
+    }
+
+    .mine {
+      background: red;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Buscaminas</h1>
+
+  <!-- ✅ CONTADOR DE MINAS -->
+  <p>Minas restantes: <span id="minesLeft">10</span></p>
+
+  <!-- ✅ BOTÓN DE INICIO -->
+  <button id="start">Iniciar juego</button>
+
+  <!-- ✅ ESTE ES EL TABLERO -->
+  <div id="board"></div>
+
+  <!-- ✅ AQUÍ SE CONECTA EL JAVASCRIPT -->
+  <script src="js/minesweeper.js"></script>
+
+</body>
+</html>
